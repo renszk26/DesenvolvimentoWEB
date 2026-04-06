@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jacquard+24&family=Space+Grotesk:wght@300..700&display=swap"
+        rel="stylesheet">
+
+    <title>Gato News #Desafio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+        .titulo {
+            font-family: "Jacquard 24", system-ui;
+            font-size: 5rem;
+            font-weight: 400;
+            font-style: normal;
+            color: #060606;
+            text-align: center;
+
+        }
+
+        .sub {
+            font-family: "Space Grotesk", sans-serif;
+            font-weight: 500;
+            font-style: normal;
+            color: #060606;
+            text-align: center;
+
+        }
+
+        .nav {
+            display: flex;
+            justify-content: center;
+            background-color: #060606;
+            padding: 1rem;
+        }
+
+        ul li a {
+            font-size: 1.5rem;
+            color: #fdda0e;
+            text-decoration: none;
+            font-family: "Space Grotesk", sans-serif;
+            font-weight: 300;
+            font-style: normal;
+            padding: 10px 15px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        ul li a:hover {
+            text-decoration: underline;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .noticias {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <header style="background-color: #fdda0e;">
+        <h1 class="titulo">Gato News 🙀</h1>
+        <marquee behavior="scroll" direction="right" scrollamount="20">
+            <h2 class="sub">Notícias sobre gatos todo dia(quando possível) | Adote um gato hoje!!</h2>
+        </marquee>
+
+        <nav class="nav">
+            <ul style="list-style: none; display: flex; gap: 2rem;">
+                <li><a href="#noticias">Notícias</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="noticias">
+        <article style="display: flex; width: 50%; gap: 1rem;">
+            <img src="https://i.ibb.co/0TkZRWT/Whats-App-Image-2026-03-30-at-17-52-46.jpg" alt="Meu gato Fidel"
+                style="object-fit: cover; width: 300px; height: 300px;">
+            <hr>
+            <div>
+                <h2 style="font-family: 'Space Grotesk', sans-serif;">Fidel vence torneio de gato mais folgado do mundo
+                    </h3>
+                    <p style="font-family: 'Space Grotesk', sans-serif;">O indiscutível campeão Fidel levou para casa a
+                        cobiçada taça de ouro do Torneio Internacional do Gato Mais Folgado do Mundo, deixando os
+                        jurados absolutamente em prantos com sua técnica milenar: ele simplesmente derreteu no tapete da
+                        sala e entrou num estado de coma seletivo, provando que a verdadeira preguiça não é um dom, é
+                        uma arte marcial.</p>
+            </div>
+        </article>
+        <hr>
+        <article style="display: flex; width: 50%; gap: 1rem;">
+            <img src="https://img.freepik.com/psd-gratuitas/retrato-de-solo-adoravel-cachorro-beagle_53876-73998.jpg?semt=ais_hybrid&w=740&q=80"
+                alt="Meu gato Fidel" style="object-fit: cover; width: 300px; height: 300px;">
+            <hr>
+            <div>
+                <h2 style="font-family: 'Space Grotesk', sans-serif;">Gato famoso e acusado de nao ser um gato, entenda
+                    o caso
+                    </h3>
+                    <p style="font-family: 'Space Grotesk', sans-serif;">Uma reviravolta bizarra chocou as redes sociais
+                        nesta manhã. O felino que conquistou milhões de seguidores está no centro de uma teoria da
+                        conspiração absurda: seria ele um cão disfarçado, uma entidade alienígena ou apenas um ator
+                        muito bem pago? Veterinários e especialistas em internet analisam as "provas" que estão
+                        dividindo a web.</p>
+            </div>
+
+        </article>
+        <hr>
+        <article style="display: flex; width: 50%; gap: 1rem;">
+            <img src="https://i.pinimg.com/736x/6d/1d/73/6d1d73b093015dcf5f85d0b1a2a6d7cc.jpg"
+                alt="Meu gato Fidel" style="object-fit: cover; width: 300px; height: 300px;">
+            <hr>
+            <div>
+                <h2 style="font-family: 'Space Grotesk', sans-serif;">Terror em teletrabalho: Gato aprende a desligar o router de Wi-Fi para chantagear a família por saquetas de atum
+                    </h3>
+                    <p style="font-family: 'Space Grotesk', sans-serif;">Um gato astuto chamado Pantufa transformou o teletrabalho de seus donos em um pesadelo ao aprender a desligar o router de Wi-Fi, usando a queda da internet como chantagem cibernética para exigir saquetas de atum premium.</p>
+            </div>
+        </article>
+    </section>
+
+    <footer style="background-color: #060606; color: #fdda0e; text-align: center; padding: 1rem; height: auto;">
+        <p>&copy; 2026 Gato News. Todos os direitos reservados.</p>
+    </footer>
+</body>
+
+</html>
